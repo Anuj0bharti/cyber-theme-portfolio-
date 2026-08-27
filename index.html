@@ -1,0 +1,1190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ==========================================================================
+       MODERN DEVELOPER PORTFOLIO TEMPLATE - HTML STRUCTURE
+       ==========================================================================
+       💡 QUICK START GUIDE:
+       1. Replace "Anuj Bharti" with your name everywhere.
+       2. Change social links (GitHub, LinkedIn, Email, Phone).
+       3. Replace assets/profile.jpg with your own picture.
+       4. Edit/Duplicate project & skill cards as needed.
+       5. Update PORTFOLIO_CONFIG in script.js for the typewriter & resume download.
+       ========================================================================== -->
+  
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- ✏️ EDIT: Page Title & Meta Tags -->
+  <title>Anuj Bharti | Software Engineer & AI Enthusiast</title>
+  <meta name="description" content="Portfolio of Anuj Bharti - Computer Science student specializing in AI, Computer Vision, and Full-Stack Web Development.">
+  <meta name="keywords" content="Portfolio, Software Engineer, Computer Science, AI, Computer Vision, Python, Web Development">
+  <meta name="author" content="Anuj Bharti">
+
+  <!-- Google Fonts (Space Grotesk, Plus Jakarta Sans, JetBrains Mono) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 Icons CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Ambient Glowing Backdrop (Controlled by style.css) -->
+  <div class="ambient-glow" aria-hidden="true">
+    <div class="glow-orb glow-orb-1"></div>
+    <div class="glow-orb glow-orb-2"></div>
+    <div class="glow-orb glow-orb-3"></div>
+  </div>
+
+  <!-- ==========================================================================
+       1. NAVIGATION BAR & HEADER
+       ========================================================================== -->
+  <header class="header" id="main-header">
+    <div class="container nav-container">
+      <!-- Brand Logo / Monogram -->
+      <a href="#hero" class="logo">
+        <div class="logo-badge">
+          <!-- ✏️ EDIT: Your Initials -->
+          <span>AB</span>
+        </div>
+        <!-- ✏️ EDIT: Your Full Name -->
+        <span>Anuj Bharti</span>
+      </a>
+
+      <!-- Navigation Links -->
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#hero" class="nav-link active"><i class="fas fa-home"></i> Home</a></li>
+        <li><a href="#about" class="nav-link"><i class="fas fa-user"></i> About</a></li>
+        <li><a href="#skills" class="nav-link"><i class="fas fa-code"></i> Skills</a></li>
+        <li><a href="#projects" class="nav-link"><i class="fas fa-layer-group"></i> Projects</a></li>
+        <li><a href="#achievements" class="nav-link"><i class="fas fa-award"></i> Honors</a></li>
+        <li><a href="#education" class="nav-link"><i class="fas fa-graduation-cap"></i> Education</a></li>
+        <li><a href="#contact" class="nav-link"><i class="fas fa-envelope"></i> Contact</a></li>
+      </ul>
+
+      <!-- Action Buttons (Theme Toggle & Resume Modal) -->
+      <div class="nav-actions">
+        <button class="theme-btn" id="theme-toggle-btn" title="Switch Theme (Cyber / OLED / Light)" aria-label="Toggle Theme">
+          <i class="fas fa-bolt" id="theme-icon"></i>
+        </button>
+
+        <a href="#resume-section" class="btn btn-outline btn-sm" data-modal-target="resume-modal">
+          <i class="fas fa-file-invoice"></i>
+          <span>Resume</span>
+        </a>
+
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Open Navigation Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       2. HERO SECTION
+       ========================================================================== -->
+  <section class="hero-section" id="hero">
+    <!-- Interactive Particle Background Canvas -->
+    <canvas id="particle-canvas"></canvas>
+    
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <!-- ✏️ EDIT: Availability Status -->
+        <div class="status-badge">
+          <span class="status-dot"></span>
+          <span>Open to Software & AI Engineering Roles</span>
+        </div>
+
+        <!-- ✏️ EDIT: Main Greeting -->
+        <h1 class="hero-title">
+          Hi, I'm <span class="gradient-text">Anuj Bharti</span>
+        </h1>
+
+        <!-- Dynamic Typewriter Subtitle (Configured in script.js -> PORTFOLIO_CONFIG) -->
+        <div class="typewriter-wrapper">
+          <span>I build & innovate as </span>
+          <span class="typewriter-text" id="typewriter-text"></span>
+          <span class="typewriter-cursor"></span>
+        </div>
+
+        <!-- ✏️ EDIT: Elevator Pitch / Career Objective -->
+        <p class="hero-description">
+          4th-year Computer Science & Engineering undergraduate at <strong>HSIT, Nidasoshi</strong> (CGPA 7.8). Passionate about crafting intelligent computer vision systems, AI-driven safety software, and robust full-stack applications to solve real-world problems.
+        </p>
+
+        <!-- Call-to-Action Buttons -->
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fas fa-rocket"></i>
+            <span>Explore Projects</span>
+          </a>
+          <button class="btn btn-secondary download-resume-trigger">
+            <i class="fas fa-download"></i>
+            <span>Download Resume</span>
+          </button>
+          <a href="#contact" class="btn btn-outline">
+            <i class="fas fa-paper-plane"></i>
+            <span>Get in Touch</span>
+          </a>
+        </div>
+
+        <!-- ✏️ EDIT: Social Links & Contact Icons -->
+        <div class="hero-socials">
+          <span class="social-label">Connect:</span>
+          <a href="https://github.com/Anuj0bharti" target="_blank" rel="noopener noreferrer" class="social-icon-link" title="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://linkedin.com/in/anuj-bharti-9626a227b" target="_blank" rel="noopener noreferrer" class="social-icon-link" title="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:anujb1877@gmail.com" class="social-icon-link" title="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+          <a href="tel:+917889672607" class="social-icon-link" title="Phone">
+            <i class="fas fa-phone-alt"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Hero Visual Profile Card -->
+      <div class="hero-visual">
+        <div class="profile-card-wrapper">
+          <!-- ✏️ EDIT: Floating Skill Badges -->
+          <div class="floating-badge badge-python">
+            <i class="fab fa-python" style="color: #38bdf8;"></i>
+            <span>Python & OpenCV</span>
+          </div>
+          <div class="floating-badge badge-ai">
+            <i class="fas fa-brain" style="color: #c084fc;"></i>
+            <span>CNN & Deep Learning</span>
+          </div>
+          <div class="floating-badge badge-cv">
+            <i class="fas fa-shield-alt" style="color: #34d399;"></i>
+            <span>AI Safety Systems</span>
+          </div>
+
+          <div class="profile-card">
+            <div class="profile-img-container">
+              <!-- ✏️ EDIT: Replace assets/profile.jpg with your photo -->
+              <img src="assets/profile.jpg" alt="Anuj Bharti" class="profile-img">
+              <div class="profile-overlay"></div>
+              <div class="profile-badge-name">
+                <h3>Anuj Bharti</h3>
+                <p>Computer Science Engineer</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ✏️ EDIT: Quick Stats Bar -->
+      <div class="hero-stats-bar">
+        <div class="stat-item">
+          <div class="stat-icon"><i class="fas fa-graduation-cap"></i></div>
+          <div class="stat-info">
+            <h4>B.E. CSE</h4>
+            <p>HSIT Nidasoshi (2023-2027)</p>
+          </div>
+        </div>
+
+        <div class="stat-item">
+          <div class="stat-icon"><i class="fas fa-chart-line"></i></div>
+          <div class="stat-info">
+            <h4>7.8 CGPA</h4>
+            <p>Consistent Academic Merit</p>
+          </div>
+        </div>
+
+        <div class="stat-item">
+          <div class="stat-icon"><i class="fas fa-trophy"></i></div>
+          <div class="stat-info">
+            <h4>2nd Prize</h4>
+            <p>HSIT Quest Paper Presentation</p>
+          </div>
+        </div>
+
+        <div class="stat-item">
+          <div class="stat-icon"><i class="fas fa-certificate"></i></div>
+          <div class="stat-info">
+            <h4>6+ Badges</h4>
+            <p>AWS, IBM & Infosys Certified</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       3. ABOUT ME SECTION
+       ========================================================================== -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge"><i class="fas fa-user-astronaut"></i> Background & Focus</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+        <p class="section-subtitle">A brief glimpse into my journey, core technical interests, and professional mission.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card">
+          <!-- ✏️ EDIT: About Narrative -->
+          <div class="about-bio">
+            <p>
+              I am currently pursuing my <strong>B.E. in Computer Science and Engineering (4th year)</strong> at <strong>Hirasugar Institute of Technology, Nidasoshi</strong>. As an aspiring software engineer, I am driven by the immense potential of Artificial Intelligence, Computer Vision, and full-stack software development to automate tasks and make life safer.
+            </p>
+            <p>
+              My hands-on experience spans building <strong>AI-based real-time animal surveillance pipelines</strong> using Convolutional Neural Networks (CNNs), creating <strong>IoT-enabled child safety tracking platforms</strong> with GPS telemetry, and engineering scalable Python and Web solutions.
+            </p>
+            <p>
+              I am seeking an opportunity to work in a high-impact organization where I can contribute my engineering skills, learn from senior leaders, and create meaningful technology.
+            </p>
+          </div>
+
+          <!-- ✏️ EDIT: 4 Pillar Strengths -->
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <i class="fas fa-eye highlight-icon"></i>
+              <div class="highlight-text">
+                <h5>Computer Vision</h5>
+                <p>CNNs, OpenCV, real-time feeds & object recognition</p>
+              </div>
+            </div>
+
+            <div class="highlight-item">
+              <i class="fas fa-microchip highlight-icon"></i>
+              <div class="highlight-text">
+                <h5>IoT & Smart Systems</h5>
+                <p>Telemetry, GPS tracking, and real-time alert triggers</p>
+              </div>
+            </div>
+
+            <div class="highlight-item">
+              <i class="fas fa-laptop-code highlight-icon"></i>
+              <div class="highlight-text">
+                <h5>Full-Stack Development</h5>
+                <p>Python, Flask, JavaScript, HTML5/CSS3 & Bootstrap</p>
+              </div>
+            </div>
+
+            <div class="highlight-item">
+              <i class="fas fa-terminal highlight-icon"></i>
+              <div class="highlight-text">
+                <h5>UNIX / Linux & Core CS</h5>
+                <p>C, Data Structures, OS Fundamentals & DBMS</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ✏️ EDIT: Profile Metadata Table -->
+        <div class="about-meta-card">
+          <h4 class="meta-title"><i class="fas fa-id-badge" style="color: var(--accent-cyan);"></i> Quick Profile Info</h4>
+          <div class="meta-list">
+            <div class="meta-row">
+              <span class="meta-label"><i class="fas fa-user-circle"></i> Full Name:</span>
+              <span class="meta-val">Anuj Bharti</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-label"><i class="fas fa-envelope"></i> Email:</span>
+              <span class="meta-val">anujb1877@gmail.com</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-label"><i class="fas fa-phone"></i> Phone:</span>
+              <span class="meta-val">(+91) 7889672607</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-label"><i class="fas fa-university"></i> Institution:</span>
+              <span class="meta-val">HSIT, Nidasoshi</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-label"><i class="fas fa-code-branch"></i> Major:</span>
+              <span class="meta-val">Computer Science & Eng.</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-label"><i class="fas fa-calendar-alt"></i> Graduation:</span>
+              <span class="meta-val">2027 (4th Year)</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-label"><i class="fas fa-language"></i> Languages:</span>
+              <div class="lang-pills">
+                <span class="lang-pill">English</span>
+                <span class="lang-pill">Hindi</span>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top: 1.75rem; text-align: center;">
+            <a href="#contact" class="btn btn-primary" style="width: 100%;">
+              <i class="fas fa-comments"></i>
+              <span>Initiate Conversation</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       4. TECHNICAL SKILLS SECTION
+       ========================================================================== -->
+  <section id="skills" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge"><i class="fas fa-tools"></i> Capabilities</span>
+        <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+        <p class="section-subtitle">Proficiencies developed through academic coursework, independent projects, and certified trainings.</p>
+      </div>
+
+      <!-- Skills Category Filter Tabs -->
+      <div class="skills-tabs">
+        <button class="tab-btn active" data-skill-filter="all"><i class="fas fa-th-large"></i> All Skills</button>
+        <button class="tab-btn" data-skill-filter="prog"><i class="fab fa-python"></i> Programming</button>
+        <button class="tab-btn" data-skill-filter="ai"><i class="fas fa-brain"></i> AI & Vision</button>
+        <button class="tab-btn" data-skill-filter="web"><i class="fas fa-globe"></i> Web Dev</button>
+        <button class="tab-btn" data-skill-filter="tools"><i class="fas fa-terminal"></i> Tools & OS</button>
+      </div>
+
+      <!-- 💡 TIP: Duplicate or remove any .skill-card below to customize your skills -->
+      <div class="skills-grid">
+        <!-- Skill 1: Python -->
+        <div class="skill-card" data-category="prog">
+          <div class="skill-header">
+            <div class="skill-icon-wrapper"><i class="fab fa-python"></i></div>
+            <span class="skill-level-badge">Advanced</span>
+          </div>
+          <h4 class="skill-title">Python Ecosystem</h4>
+          <div class="skill-tags">
+            <span class="skill-tag">NumPy</span>
+            <span class="skill-tag">Pandas</span>
+            <span class="skill-tag">OpenCV</span>
+            <span class="skill-tag">Matplotlib</span>
+            <span class="skill-tag">Flask</span>
+            <span class="skill-tag">Pygame</span>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" style="width: 90%;"></div>
+          </div>
+        </div>
+
+        <!-- Skill 2: AI & Vision -->
+        <div class="skill-card" data-category="ai">
+          <div class="skill-header">
+            <div class="skill-icon-wrapper"><i class="fas fa-robot"></i></div>
+            <span class="skill-level-badge">Proficient</span>
+          </div>
+          <h4 class="skill-title">AI & Computer Vision</h4>
+          <div class="skill-tags">
+            <span class="skill-tag">CNNs</span>
+            <span class="skill-tag">Object Detection</span>
+            <span class="skill-tag">Image Processing</span>
+            <span class="skill-tag">Live Video Inference</span>
+            <span class="skill-tag">Generative AI</span>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" style="width: 85%;"></div>
+          </div>
+        </div>
+
+        <!-- Skill 3: Web Development -->
+        <div class="skill-card" data-category="web">
+          <div class="skill-header">
+            <div class="skill-icon-wrapper"><i class="fas fa-code"></i></div>
+            <span class="skill-level-badge">Proficient</span>
+          </div>
+          <h4 class="skill-title">Web Development</h4>
+          <div class="skill-tags">
+            <span class="skill-tag">HTML5</span>
+            <span class="skill-tag">CSS3</span>
+            <span class="skill-tag">JavaScript (ES6+)</span>
+            <span class="skill-tag">Bootstrap</span>
+            <span class="skill-tag">Responsive UI</span>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" style="width: 85%;"></div>
+          </div>
+        </div>
+
+        <!-- Skill 4: C Programming -->
+        <div class="skill-card" data-category="prog">
+          <div class="skill-header">
+            <div class="skill-icon-wrapper"><i class="fas fa-c"></i></div>
+            <span class="skill-level-badge">Strong Core</span>
+          </div>
+          <h4 class="skill-title">C & Data Structures</h4>
+          <div class="skill-tags">
+            <span class="skill-tag">Pointers</span>
+            <span class="skill-tag">Dynamic Memory</span>
+            <span class="skill-tag">File Handling</span>
+            <span class="skill-tag">Data Structures</span>
+            <span class="skill-tag">Algorithms</span>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" style="width: 80%;"></div>
+          </div>
+        </div>
+
+        <!-- Skill 5: Linux / UNIX -->
+        <div class="skill-card" data-category="tools">
+          <div class="skill-header">
+            <div class="skill-icon-wrapper"><i class="fab fa-linux"></i></div>
+            <span class="skill-level-badge">Certified</span>
+          </div>
+          <h4 class="skill-title">UNIX & Linux OS</h4>
+          <div class="skill-tags">
+            <span class="skill-tag">Bash Shell</span>
+            <span class="skill-tag">Process Management</span>
+            <span class="skill-tag">File Permissions</span>
+            <span class="skill-tag">Infosys Springboard</span>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" style="width: 85%;"></div>
+          </div>
+        </div>
+
+        <!-- Skill 6: DBMS & SQL -->
+        <div class="skill-card" data-category="tools">
+          <div class="skill-header">
+            <div class="skill-icon-wrapper"><i class="fas fa-database"></i></div>
+            <span class="skill-level-badge">Proficient</span>
+          </div>
+          <h4 class="skill-title">DBMS & Databases</h4>
+          <div class="skill-tags">
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">Relational Schemas</span>
+            <span class="skill-tag">Data Storage</span>
+            <span class="skill-tag">Query Optimization</span>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" style="width: 78%;"></div>
+          </div>
+        </div>
+
+        <!-- Skill 7: IoT & Sensors -->
+        <div class="skill-card" data-category="tools">
+          <div class="skill-header">
+            <div class="skill-icon-wrapper"><i class="fas fa-satellite-dish"></i></div>
+            <span class="skill-level-badge">Hands-On</span>
+          </div>
+          <h4 class="skill-title">IoT & GPS Systems</h4>
+          <div class="skill-tags">
+            <span class="skill-tag">Smartwatch Sensors</span>
+            <span class="skill-tag">GPS Telemetry</span>
+            <span class="skill-tag">Alert Triggers</span>
+            <span class="skill-tag">Hardware/Web Interfacing</span>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" style="width: 75%;"></div>
+          </div>
+        </div>
+
+        <!-- Skill 8: Git, GitHub & Java -->
+        <div class="skill-card" data-category="prog">
+          <div class="skill-header">
+            <div class="skill-icon-wrapper"><i class="fab fa-git-alt"></i></div>
+            <span class="skill-level-badge">Proficient</span>
+          </div>
+          <h4 class="skill-title">Git, GitHub & Java</h4>
+          <div class="skill-tags">
+            <span class="skill-tag">Git CLI</span>
+            <span class="skill-tag">GitHub Workflows</span>
+            <span class="skill-tag">Java OOP</span>
+            <span class="skill-tag">Problem Solving</span>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" style="width: 80%;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       5. FEATURED PROJECTS SECTION
+       ========================================================================== -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge"><i class="fas fa-code-branch"></i> Portfolio Work</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+        <p class="section-subtitle">Real-world systems, computer vision models, and full-stack software built to solve problems.</p>
+      </div>
+
+      <!-- Project Category Filters -->
+      <div class="projects-filter">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="ai">AI & Vision</button>
+        <button class="filter-btn" data-filter="iot">IoT & Safety</button>
+        <button class="filter-btn" data-filter="web">Web & Python</button>
+      </div>
+
+      <!-- 💡 TIP: Duplicate or modify .project-card elements below to showcase your own projects -->
+      <div class="projects-grid">
+        <!-- Project 1: Animal Detection -->
+        <div class="project-card" data-category="ai">
+          <div class="project-banner">
+            <i class="fas fa-paw project-banner-icon"></i>
+            <span class="project-category-badge">AI / Computer Vision</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Animal Detection & Recognition using AI</h3>
+            <p class="project-desc">
+              An intelligent surveillance system using deep Convolutional Neural Networks (CNN) to detect, classify, and track animals in agricultural farms, zoos, and restricted human settlements.
+            </p>
+            <ul class="project-features">
+              <li><i class="fas fa-check-circle"></i> Real-time image, recorded video, and live stream feed analysis.</li>
+              <li><i class="fas fa-check-circle"></i> High accuracy detection alerts for early intrusion prevention.</li>
+              <li><i class="fas fa-check-circle"></i> User-friendly interface with DBMS backend for incident logs.</li>
+            </ul>
+            <div class="project-tech-stack">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">CNN</span>
+              <span class="tech-tag">OpenCV</span>
+              <span class="tech-tag">DBMS</span>
+              <span class="tech-tag">Flask</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn btn-primary btn-sm" data-modal-target="modal-project-animal">
+                <i class="fas fa-info-circle"></i> Project Details
+              </button>
+              <a href="https://github.com/Anuj0bharti" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                <i class="fab fa-github"></i> Repository
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Child Safety -->
+        <div class="project-card" data-category="iot">
+          <div class="project-banner" style="background: linear-gradient(135deg, #0e1e2d 0%, #1e2815 100%);">
+            <i class="fas fa-shield-virus project-banner-icon" style="color: var(--accent-emerald);"></i>
+            <span class="project-category-badge" style="color: var(--accent-emerald); border-color: rgba(16,185,129,0.3);">AI + IoT Safety</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">AI Early Warning & Reporting for Child Safety</h3>
+            <p class="project-desc">
+              A comprehensive child monitoring ecosystem combining smart wearable software, real-time GPS telemetry, and AI behavioral analysis to detect distress situations immediately.
+            </p>
+            <ul class="project-features">
+              <li><i class="fas fa-check-circle"></i> Real-time continuous child monitoring, geofencing & tracking.</li>
+              <li><i class="fas fa-check-circle"></i> Smartwatch integrated software with instant SOS alert mechanism.</li>
+              <li><i class="fas fa-check-circle"></i> Multi-platform reporting dashboard for parents & emergency contacts.</li>
+            </ul>
+            <div class="project-tech-stack">
+              <span class="tech-tag">AI</span>
+              <span class="tech-tag">IoT</span>
+              <span class="tech-tag">GPS</span>
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Web/Mobile UI</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn btn-primary btn-sm" data-modal-target="modal-project-safety">
+                <i class="fas fa-info-circle"></i> Project Details
+              </button>
+              <a href="https://github.com/Anuj0bharti" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                <i class="fab fa-github"></i> Architecture
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Generative AI & Vision Labs -->
+        <div class="project-card" data-category="ai">
+          <div class="project-banner" style="background: linear-gradient(135deg, #241433 0%, #111e38 100%);">
+            <i class="fas fa-network-wired project-banner-icon" style="color: var(--accent-purple);"></i>
+            <span class="project-category-badge" style="color: var(--accent-purple); border-color: rgba(157,78,221,0.3);">Generative AI / ML</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Generative AI & Computer Vision Prototypes</h3>
+            <p class="project-desc">
+              Applied deep learning experiments and Generative AI pipelines developed in conjunction with AWS Academy Generative AI training and IBM SkillsBuild programs.
+            </p>
+            <ul class="project-features">
+              <li><i class="fas fa-check-circle"></i> Image transformation, boundary detection & object tracking.</li>
+              <li><i class="fas fa-check-circle"></i> Neural data preprocessing and Matplotlib visual telemetry.</li>
+              <li><i class="fas fa-check-circle"></i> AWS Bedrock / Foundation model integration workflows.</li>
+            </ul>
+            <div class="project-tech-stack">
+              <span class="tech-tag">AWS GenAI</span>
+              <span class="tech-tag">NumPy</span>
+              <span class="tech-tag">Pandas</span>
+              <span class="tech-tag">Matplotlib</span>
+              <span class="tech-tag">OpenCV</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn btn-primary btn-sm" data-modal-target="modal-project-genai">
+                <i class="fas fa-info-circle"></i> Details
+              </button>
+              <a href="https://github.com/Anuj0bharti" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                <i class="fab fa-github"></i> Code
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: Python & Web Mini Projects -->
+        <div class="project-card" data-category="web">
+          <div class="project-banner" style="background: linear-gradient(135deg, #1b2838 0%, #15222e 100%);">
+            <i class="fas fa-gamepad project-banner-icon" style="color: var(--accent-blue);"></i>
+            <span class="project-category-badge" style="color: var(--accent-blue); border-color: rgba(79,172,254,0.3);">Python & Web Dev</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Interactive Python & Modern Web Utilities</h3>
+            <p class="project-desc">
+              A collection of algorithmic applications, Pygame interactive simulations, Flask micro-services, and responsive web templates utilizing modern JavaScript and Bootstrap.
+            </p>
+            <ul class="project-features">
+              <li><i class="fas fa-check-circle"></i> Custom 2D game loops & physics using Pygame.</li>
+              <li><i class="fas fa-check-circle"></i> High-performance C data structure implementations with pointer logic.</li>
+              <li><i class="fas fa-check-circle"></i> Infosys Springboard modern web development certified standards.</li>
+            </ul>
+            <div class="project-tech-stack">
+              <span class="tech-tag">Flask</span>
+              <span class="tech-tag">Pygame</span>
+              <span class="tech-tag">C Lang</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">Bootstrap</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn btn-primary btn-sm" data-modal-target="modal-project-mini">
+                <i class="fas fa-info-circle"></i> Details
+              </button>
+              <a href="https://github.com/Anuj0bharti" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                <i class="fab fa-github"></i> Explore
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       6. ACHIEVEMENTS & CERTIFICATIONS SECTION
+       ========================================================================== -->
+  <section id="achievements" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge"><i class="fas fa-medal"></i> Recognition & Badges</span>
+        <h2 class="section-title">Certifications & <span class="gradient-text">Achievements</span></h2>
+        <p class="section-subtitle">Formal credentials, industry trainings, and competitive milestones achieved.</p>
+      </div>
+
+      <!-- 💡 TIP: Duplicate or edit .cert-card below to add your certificates -->
+      <div class="achievements-grid">
+        <!-- Achievement 1 -->
+        <div class="cert-card">
+          <div class="cert-icon" style="color: #f59e0b;">
+            <i class="fas fa-award"></i>
+          </div>
+          <div class="cert-content">
+            <h4>2nd Prize – Technical Paper Presentation</h4>
+            <p class="cert-issuer">HSIT Quest 2026</p>
+            <p class="cert-desc">Awarded 2nd Prize for presenting an advanced technical research paper evaluating emerging computing and AI architectures.</p>
+          </div>
+        </div>
+
+        <!-- Achievement 2 -->
+        <div class="cert-card">
+          <div class="cert-icon" style="color: #a855f7;">
+            <i class="fas fa-laptop-code"></i>
+          </div>
+          <div class="cert-content">
+            <h4>Hackathon Finalist</h4>
+            <p class="cert-issuer">Hirasugar Institute of Technology</p>
+            <p class="cert-desc">Reached the grand finale by conceptualizing and prototyping innovative engineering solutions within time constraints.</p>
+          </div>
+        </div>
+
+        <!-- Achievement 3 -->
+        <div class="cert-card">
+          <div class="cert-icon" style="color: #ff9900;">
+            <i class="fab fa-aws"></i>
+          </div>
+          <div class="cert-content">
+            <h4>AWS Academy Graduate – Generative AI Foundations</h4>
+            <p class="cert-issuer">AWS Academy (Training Badge)</p>
+            <p class="cert-desc">Completed comprehensive coursework on Large Language Models, prompt engineering, and AWS cloud AI workflows.</p>
+          </div>
+        </div>
+
+        <!-- Achievement 4 -->
+        <div class="cert-card">
+          <div class="cert-icon" style="color: #007acc;">
+            <i class="fab fa-linux"></i>
+          </div>
+          <div class="cert-content">
+            <h4>UNIX & Linux OS Fundamentals</h4>
+            <p class="cert-issuer">Infosys Springboard</p>
+            <p class="cert-desc">Trained in Linux file systems, shell commands, process control, piping, and system administration fundamentals.</p>
+          </div>
+        </div>
+
+        <!-- Achievement 5 -->
+        <div class="cert-card">
+          <div class="cert-icon" style="color: #1f70c1;">
+            <i class="fas fa-brain"></i>
+          </div>
+          <div class="cert-content">
+            <h4>Artificial Intelligence Fundamentals</h4>
+            <p class="cert-issuer">IBM SkillsBuild</p>
+            <p class="cert-desc">Comprehensive certification covering machine learning paradigms, neural networks, ethics in AI, and real-world deployment.</p>
+          </div>
+        </div>
+
+        <!-- Achievement 6 -->
+        <div class="cert-card">
+          <div class="cert-icon" style="color: #10b981;">
+            <i class="fas fa-code"></i>
+          </div>
+          <div class="cert-content">
+            <h4>Modern Web Development</h4>
+            <p class="cert-issuer">Infosys Springboard</p>
+            <p class="cert-desc">Mastered contemporary responsive web practices, modern HTML5/CSS3 structures, JavaScript interactivity, and UI frameworks.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       7. EDUCATION SECTION
+       ========================================================================== -->
+  <section id="education">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge"><i class="fas fa-graduation-cap"></i> Academic Background</span>
+        <h2 class="section-title">Educational <span class="gradient-text">Qualifications</span></h2>
+        <p class="section-subtitle">Consistent academic record across high school, pre-university, and engineering.</p>
+      </div>
+
+      <!-- 💡 TIP: Add or edit your schools/degrees in the timeline below -->
+      <div class="timeline-container">
+        <!-- Education 1 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3 class="timeline-title">B.E. Computer Science & Engineering</h3>
+              <span class="timeline-period">2023 - 2027</span>
+            </div>
+            <p class="timeline-institution">Hirasugar Institute of Technology (HSIT), Nidasoshi</p>
+            <div>
+              <span class="timeline-grade"><i class="fas fa-star"></i> CGPA: 7.8 (till 6th semester)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education 2 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3 class="timeline-title">Pre-University Course (PUC / 12th)</h3>
+              <span class="timeline-period">Completed 2023</span>
+            </div>
+            <p class="timeline-institution">Rigeda Convent Higher Secondary School</p>
+            <div>
+              <span class="timeline-grade"><i class="fas fa-check-circle"></i> Percentage: 76%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education 3 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3 class="timeline-title">Secondary School Leaving Certificate (SSLC / 10th)</h3>
+              <span class="timeline-period">Completed 2021</span>
+            </div>
+            <p class="timeline-institution">Rigeda Convent Higher Secondary School</p>
+            <div>
+              <span class="timeline-grade"><i class="fas fa-check-circle"></i> Percentage: 71.5%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       8. RESUME ACTION CTA SECTION
+       ========================================================================== -->
+  <section id="resume-section" style="padding-top: 2rem;">
+    <div class="container">
+      <div class="resume-cta-card">
+        <h3>Looking for a Complete <span class="gradient-text">Resume</span>?</h3>
+        <p>
+          Download my formatted resume document or open the interactive ATS-compliant printable view with all project details, certifications, and academic scores.
+        </p>
+        <div class="resume-actions-group">
+          <button class="btn btn-primary download-resume-trigger">
+            <i class="fas fa-download"></i>
+            <span>Download Resume (.doc / .txt)</span>
+          </button>
+          <button class="btn btn-secondary print-resume-trigger">
+            <i class="fas fa-print"></i>
+            <span>Print ATS PDF Resume</span>
+          </button>
+          <button class="btn btn-outline" data-modal-target="resume-modal">
+            <i class="fas fa-eye"></i>
+            <span>Live Interactive Preview</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       9. CONTACT SECTION
+       ========================================================================== -->
+  <section id="contact" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge"><i class="fas fa-paper-plane"></i> Get in Touch</span>
+        <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+        <p class="section-subtitle">I'm actively open for entry-level Software Engineer, AI/ML Developer, and Full-Stack roles.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- ✏️ EDIT: Contact Info & One-Click Copy Cards -->
+        <div class="contact-info-cards">
+          <!-- Email Card -->
+          <div class="contact-info-item">
+            <div class="contact-info-left">
+              <div class="contact-info-icon"><i class="fas fa-envelope"></i></div>
+              <div class="contact-info-text">
+                <h5>Email Address</h5>
+                <p>anujb1877@gmail.com</p>
+              </div>
+            </div>
+            <button class="copy-btn" data-copy="anujb1877@gmail.com" title="Copy Email">
+              <i class="fas fa-copy"></i> Copy
+            </button>
+          </div>
+
+          <!-- Phone Card -->
+          <div class="contact-info-item">
+            <div class="contact-info-left">
+              <div class="contact-info-icon"><i class="fas fa-phone-alt"></i></div>
+              <div class="contact-info-text">
+                <h5>Phone Number</h5>
+                <p>(+91) 7889672607</p>
+              </div>
+            </div>
+            <button class="copy-btn" data-copy="+917889672607" title="Copy Phone Number">
+              <i class="fas fa-copy"></i> Copy
+            </button>
+          </div>
+
+          <!-- LinkedIn Card -->
+          <div class="contact-info-item">
+            <div class="contact-info-left">
+              <div class="contact-info-icon"><i class="fab fa-linkedin-in"></i></div>
+              <div class="contact-info-text">
+                <h5>LinkedIn Profile</h5>
+                <p>/anuj-bharti-9626a227b</p>
+              </div>
+            </div>
+            <a href="https://linkedin.com/in/anuj-bharti-9626a227b" target="_blank" rel="noopener noreferrer" class="copy-btn" style="text-decoration: none;">
+              <i class="fas fa-external-link-alt"></i> Visit
+            </a>
+          </div>
+
+          <!-- GitHub Card -->
+          <div class="contact-info-item">
+            <div class="contact-info-left">
+              <div class="contact-info-icon"><i class="fab fa-github"></i></div>
+              <div class="contact-info-text">
+                <h5>GitHub Profile</h5>
+                <p>@Anuj0bharti</p>
+              </div>
+            </div>
+            <a href="https://github.com/Anuj0bharti" target="_blank" rel="noopener noreferrer" class="copy-btn" style="text-decoration: none;">
+              <i class="fas fa-external-link-alt"></i> Visit
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive Contact Form -->
+        <div class="contact-form-card">
+          <h4 style="font-size: 1.3rem; margin-bottom: 1.5rem; font-weight: 700;">Send a Direct Message</h4>
+          <form id="contact-form">
+            <div class="form-group">
+              <label class="form-label" for="contact-name">Your Name *</label>
+              <input type="text" id="contact-name" class="form-input" placeholder="e.g. John Doe / Tech Recruiter" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="contact-email">Your Email *</label>
+              <input type="email" id="contact-email" class="form-input" placeholder="e.g. john@company.com" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="contact-subject">Subject</label>
+              <input type="text" id="contact-subject" class="form-input" placeholder="e.g. Software Engineering Opportunity / Collaboration">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="contact-message">Message *</label>
+              <textarea id="contact-message" class="form-textarea" placeholder="Hello Anuj, I would like to discuss..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">
+              <i class="fas fa-paper-plane"></i>
+              <span>Send Message</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <h4>Anuj Bharti</h4>
+          <p>Computer Science Engineer | AI & Web Developer</p>
+        </div>
+        <ul class="footer-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Anuj Bharti. All rights reserved. Built with Modern Portfolio Template.</p>
+        <button class="back-to-top-btn" id="back-to-top" title="Back to top" aria-label="Back to top">
+          <i class="fas fa-chevron-up"></i>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       10. MODALS (RESUME & PROJECT DETAILS)
+       ========================================================================== -->
+
+  <!-- Modal: Live ATS Resume Preview -->
+  <div class="modal-overlay" id="resume-modal">
+    <div class="modal-content" style="max-width: 850px;">
+      <button class="modal-close" data-modal-close aria-label="Close modal">
+        <i class="fas fa-times"></i>
+      </button>
+
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; flex-wrap: wrap; gap: 1rem;">
+        <h3 style="font-size: 1.4rem; font-weight: 800;">Curriculum Vitae / Resume</h3>
+        <div style="display: flex; gap: 0.75rem;">
+          <button class="btn btn-primary btn-sm print-resume-trigger">
+            <i class="fas fa-print"></i> Print / Save PDF
+          </button>
+          <button class="btn btn-secondary btn-sm download-resume-trigger">
+            <i class="fas fa-download"></i> Download Text
+          </button>
+        </div>
+      </div>
+
+      <!-- ✏️ EDIT: Resume Sheet Content -->
+      <div class="resume-sheet" id="printable-resume">
+        <div class="resume-header">
+          <h1 style="font-size: 1.8rem; font-weight: 800; text-transform: uppercase; margin-bottom: 0.35rem; color: #0f172a;">ANUJ BHARTI</h1>
+          <p style="font-size: 0.95rem; color: #475569; margin-bottom: 0.4rem;">
+            <strong>(+91) 7889672607</strong> &nbsp;|&nbsp; <strong>anujb1877@gmail.com</strong>
+          </p>
+          <p style="font-size: 0.9rem; color: #0284c7;">
+            <a href="https://github.com/Anuj0bharti" target="_blank">github.com/Anuj0bharti</a> &nbsp;|&nbsp;
+            <a href="https://linkedin.com/in/anuj-bharti-9626a227b" target="_blank">linkedin.com/in/anuj-bharti-9626a227b</a>
+          </p>
+        </div>
+
+        <h3 class="resume-section-title">Career Objective</h3>
+        <p style="font-size: 0.92rem; color: #334155; margin-bottom: 1rem;">
+          I am currently pursuing my B.E. in Computer Science (4th year) at Hirasugar Institute of Technology, Nidasoshi. As a fresher, I seek an opportunity to work in an organization where I can utilize my knowledge and contribute positively toward achieving organizational goals.
+        </p>
+
+        <h3 class="resume-section-title">Educational Qualifications</h3>
+        <ul style="list-style: square; padding-left: 1.25rem; font-size: 0.92rem; color: #334155; margin-bottom: 1rem; line-height: 1.6;">
+          <li><strong>B.E. Computer Science and Engineering</strong>, HSIT, Nidasoshi (2023 - 2027) &mdash; <strong>CGPA: 7.8</strong> (till 6th sem)</li>
+          <li><strong>PUC (12th)</strong>, Rigeda Convent Hr. Sec. School (2023) &mdash; <strong>76%</strong></li>
+          <li><strong>SSLC (10th)</strong>, Rigeda Convent Hr. Sec. School (2021) &mdash; <strong>71.5%</strong></li>
+        </ul>
+
+        <h3 class="resume-section-title">Key Projects</h3>
+        <div style="margin-bottom: 0.85rem;">
+          <p style="font-size: 0.95rem; font-weight: 700; color: #0f172a;">
+            &bull; Animal Detection and Recognition using AI <span style="font-weight: normal; color: #64748b; font-size: 0.85rem;">(Python, AI, DBMS, CNN, OpenCV)</span>
+          </p>
+          <ul style="list-style: circle; padding-left: 1.5rem; font-size: 0.88rem; color: #475569;">
+            <li>Can be used for surveillance in farms, zoos, and restricted areas.</li>
+            <li>Image, live and video input support for automated recognition.</li>
+            <li>User-friendly interface for instant detection results and event logging.</li>
+          </ul>
+        </div>
+
+        <div style="margin-bottom: 0.85rem;">
+          <p style="font-size: 0.95rem; font-weight: 700; color: #0f172a;">
+            &bull; AI-Enabled Early Warning & Reporting System for Child Safety <span style="font-weight: normal; color: #64748b; font-size: 0.85rem;">(AI, IoT, GPS, Python, Mobile/Web)</span>
+          </p>
+          <ul style="list-style: circle; padding-left: 1.5rem; font-size: 0.88rem; color: #475569;">
+            <li>Real-time continuous child monitoring, location tracking, and geofencing.</li>
+            <li>Smart safety software for smartwatch with urgent SOS alert system.</li>
+            <li>Technologies: AI, IoT, GPS, Python, Mobile/Web Application.</li>
+          </ul>
+        </div>
+
+        <div style="margin-bottom: 1rem;">
+          <p style="font-size: 0.95rem; font-weight: 700; color: #0f172a;">
+            &bull; Python & Web Dev Mini Projects <span style="font-weight: normal; color: #64748b; font-size: 0.85rem;">(Flask, Pygame, C, Java, JavaScript)</span>
+          </p>
+          <ul style="list-style: circle; padding-left: 1.5rem; font-size: 0.88rem; color: #475569;">
+            <li>Built data structure simulations, interactive 2D games, and responsive web portals.</li>
+          </ul>
+        </div>
+
+        <h3 class="resume-section-title">Certifications and Achievements</h3>
+        <ol style="padding-left: 1.25rem; font-size: 0.9rem; color: #334155; margin-bottom: 1rem; line-height: 1.6;">
+          <li>UNIX & Linux OS Fundamentals Training offered by Infosys Springboard</li>
+          <li><strong>2nd Prize – Technical Paper Presentation</strong>, HSIT Quest 2026</li>
+          <li>Modern Web Development offered by Infosys Springboard</li>
+          <li>AWS Academy Graduate - Generative AI Foundations - Training Badge</li>
+          <li>Hackathon Finalist – Hirasugar Institute of Technology</li>
+          <li>Artificial Intelligence Fundamentals – IBM SkillsBuild</li>
+        </ol>
+
+        <h3 class="resume-section-title">Technical Skills</h3>
+        <p style="font-size: 0.9rem; color: #334155; margin-bottom: 0.4rem;">
+          <strong>Programming & Frameworks:</strong> Python (NumPy, Pandas, OpenCV, Matplotlib, Flask, Pygame), C (Data Structures, Pointers, File Handling), Java
+        </p>
+        <p style="font-size: 0.9rem; color: #334155; margin-bottom: 0.4rem;">
+          <strong>Web Development:</strong> HTML, CSS, JavaScript, Bootstrap, Responsive Layouts
+        </p>
+        <p style="font-size: 0.9rem; color: #334155; margin-bottom: 0.4rem;">
+          <strong>Platforms & Tools:</strong> Linux/UNIX OS, Git & GitHub, DBMS/SQL, IoT & GPS
+        </p>
+
+        <h3 class="resume-section-title">Languages Known</h3>
+        <p style="font-size: 0.9rem; color: #334155;">
+          English, Hindi
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Project 1 Details -->
+  <div class="modal-overlay" id="modal-project-animal">
+    <div class="modal-content">
+      <button class="modal-close" data-modal-close aria-label="Close modal">
+        <i class="fas fa-times"></i>
+      </button>
+      <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem;">
+        <i class="fas fa-paw" style="font-size: 2rem; color: var(--accent-cyan);"></i>
+        <h3 style="font-size: 1.4rem; font-weight: 800;">Animal Detection and Recognition using AI</h3>
+      </div>
+      <p style="color: var(--text-secondary); margin-bottom: 1.25rem;">
+        A high-efficiency deep learning computer vision system designed for autonomous wildlife and domestic animal surveillance across farms, forest borders, and national parks.
+      </p>
+      <h4 style="font-size: 1.05rem; margin-bottom: 0.5rem; color: var(--accent-cyan);">Key Architecture & Features:</h4>
+      <ul style="list-style: square; padding-left: 1.25rem; color: var(--text-secondary); margin-bottom: 1.25rem; line-height: 1.7;">
+        <li><strong>Multi-Source Feeds:</strong> Live webcam inputs, RTSP video streams, and pre-recorded high-resolution videos.</li>
+        <li><strong>Deep CNN Model:</strong> Convolutional feature extraction for accurate bounding box detection and species classification.</li>
+        <li><strong>Automated Alert Pipeline:</strong> Generates immediate alarms upon detecting predator or crop-threatening animal intrusions.</li>
+        <li><strong>Database Integration:</strong> Structured DBMS logging of timestamps, detected classes, and confidence scores for historical auditing.</li>
+      </ul>
+      <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+        <a href="https://github.com/Anuj0bharti" target="_blank" class="btn btn-primary btn-sm"><i class="fab fa-github"></i> View GitHub Code</a>
+        <button class="btn btn-secondary btn-sm" data-modal-close>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Project 2 Details -->
+  <div class="modal-overlay" id="modal-project-safety">
+    <div class="modal-content">
+      <button class="modal-close" data-modal-close aria-label="Close modal">
+        <i class="fas fa-times"></i>
+      </button>
+      <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem;">
+        <i class="fas fa-shield-virus" style="font-size: 2rem; color: var(--accent-emerald);"></i>
+        <h3 style="font-size: 1.4rem; font-weight: 800;">AI Early Warning & Child Safety System</h3>
+      </div>
+      <p style="color: var(--text-secondary); margin-bottom: 1.25rem;">
+        An end-to-end intelligent IoT monitoring solution engineered to protect children in transit and urban environments through connected wearable intelligence.
+      </p>
+      <h4 style="font-size: 1.05rem; margin-bottom: 0.5rem; color: var(--accent-emerald);">Key Architecture & Features:</h4>
+      <ul style="list-style: square; padding-left: 1.25rem; color: var(--text-secondary); margin-bottom: 1.25rem; line-height: 1.7;">
+        <li><strong>Smartwatch Software:</strong> Lightweight telemetry client collecting GPS coordinates, motion data, and emergency button triggers.</li>
+        <li><strong>Geo-Fencing Intelligence:</strong> Automated boundary violation detection alerting parents when the child exits designated safe zones.</li>
+        <li><strong>Immediate SOS Alert System:</strong> Sends synchronized emergency notifications with live navigation coordinates.</li>
+        <li><strong>Synchronized Dashboard:</strong> Mobile and web interface for instant monitoring and historical route tracking.</li>
+      </ul>
+      <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+        <a href="https://github.com/Anuj0bharti" target="_blank" class="btn btn-primary btn-sm"><i class="fab fa-github"></i> View Repository</a>
+        <button class="btn btn-secondary btn-sm" data-modal-close>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Project 3 Details -->
+  <div class="modal-overlay" id="modal-project-genai">
+    <div class="modal-content">
+      <button class="modal-close" data-modal-close aria-label="Close modal">
+        <i class="fas fa-times"></i>
+      </button>
+      <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem;">
+        <i class="fas fa-brain" style="font-size: 2rem; color: var(--accent-purple);"></i>
+        <h3 style="font-size: 1.4rem; font-weight: 800;">Generative AI & Machine Learning Labs</h3>
+      </div>
+      <p style="color: var(--text-secondary); margin-bottom: 1.25rem;">
+        Cutting-edge exploratory projects focusing on Generative AI architectures, prompt optimization, and computer vision data pipelines.
+      </p>
+      <ul style="list-style: square; padding-left: 1.25rem; color: var(--text-secondary); margin-bottom: 1.25rem; line-height: 1.7;">
+        <li>Applied methodologies from AWS Academy Generative AI Graduate training.</li>
+        <li>Computer vision feature extractions using OpenCV, NumPy vectorization, and Matplotlib data visuals.</li>
+        <li>Dataset preprocessing and validation workflows for machine learning model training.</li>
+      </ul>
+      <div style="display: flex; gap: 0.75rem;">
+        <a href="https://github.com/Anuj0bharti" target="_blank" class="btn btn-primary btn-sm"><i class="fab fa-github"></i> View GitHub</a>
+        <button class="btn btn-secondary btn-sm" data-modal-close>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Project 4 Details -->
+  <div class="modal-overlay" id="modal-project-mini">
+    <div class="modal-content">
+      <button class="modal-close" data-modal-close aria-label="Close modal">
+        <i class="fas fa-times"></i>
+      </button>
+      <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem;">
+        <i class="fas fa-laptop-code" style="font-size: 2rem; color: var(--accent-blue);"></i>
+        <h3 style="font-size: 1.4rem; font-weight: 800;">Python, C & Web Dev Mini Projects</h3>
+      </div>
+      <p style="color: var(--text-secondary); margin-bottom: 1.25rem;">
+        A portfolio of academic and experimental mini-projects testing algorithmic efficiency, pointer manipulations, and modern web interfaces.
+      </p>
+      <ul style="list-style: square; padding-left: 1.25rem; color: var(--text-secondary); margin-bottom: 1.25rem; line-height: 1.7;">
+        <li><strong>Pygame Simulations:</strong> Interactive 2D arcade mechanics and state machines.</li>
+        <li><strong>C Data Structures:</strong> Memory management, linked lists, trees, and file systems.</li>
+        <li><strong>Flask Web Apps:</strong> REST API backends with responsive Bootstrap frontends.</li>
+      </ul>
+      <div style="display: flex; gap: 0.75rem;">
+        <a href="https://github.com/Anuj0bharti" target="_blank" class="btn btn-primary btn-sm"><i class="fab fa-github"></i> Browse Code</a>
+        <button class="btn btn-secondary btn-sm" data-modal-close>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>

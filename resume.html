@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ==========================================================================
+       MODERN DEVELOPER PORTFOLIO - ATS-FRIENDLY RESUME TEMPLATE
+       ==========================================================================
+       💡 Quick Tip:
+       - Edit the text below with your credentials, education, and projects.
+       - The print button will automatically format this into a clean PDF!
+       ========================================================================== -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- ✏️ EDIT: Resume Title -->
+  <title>Anuj Bharti - Resume</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #0b0f19;
+      color: #334155;
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+    .action-bar {
+      max-width: 850px;
+      margin: 0 auto 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.65rem 1.25rem;
+      border-radius: 9999px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: all 0.2s ease;
+    }
+    .btn-back {
+      background: rgba(255, 255, 255, 0.1);
+      color: #f8fafc;
+    }
+    .btn-back:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+    .btn-print {
+      background: linear-gradient(135deg, #00f2fe 0%, #4facfe 100%);
+      color: #0b0f19;
+      box-shadow: 0 0 20px rgba(0, 242, 254, 0.3);
+    }
+    .btn-print:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 0 30px rgba(0, 242, 254, 0.5);
+    }
+    .resume-container {
+      max-width: 850px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 3.5rem 3rem;
+      border-radius: 12px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+    }
+    .resume-header {
+      text-align: center;
+      border-bottom: 2px solid #0284c7;
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.5rem;
+    }
+    h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 2.2rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: #0f172a;
+      margin-bottom: 0.35rem;
+    }
+    .contact-line {
+      font-size: 0.95rem;
+      color: #475569;
+      margin-bottom: 0.4rem;
+    }
+    .links-line a {
+      color: #0284c7;
+      text-decoration: none;
+      font-weight: 600;
+      margin: 0 0.5rem;
+    }
+    .links-line a:hover {
+      text-decoration: underline;
+    }
+    .section-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0284c7;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 0.35rem;
+      margin: 1.5rem 0 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    p, li {
+      font-size: 0.94rem;
+      color: #334155;
+    }
+    ul, ol {
+      padding-left: 1.5rem;
+      line-height: 1.65;
+    }
+    .project-item {
+      margin-bottom: 1rem;
+    }
+    .project-title {
+      font-weight: 700;
+      color: #0f172a;
+      font-size: 0.98rem;
+    }
+    .project-tech {
+      font-weight: 500;
+      color: #64748b;
+      font-size: 0.88rem;
+    }
+    .edu-item {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 0.4rem;
+    }
+    .edu-degree {
+      font-weight: 700;
+      color: #0f172a;
+    }
+    .edu-score {
+      font-weight: 700;
+      color: #059669;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+      .action-bar {
+        display: none !important;
+      }
+      .resume-container {
+        box-shadow: none;
+        padding: 0;
+        border-radius: 0;
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Action Bar -->
+  <div class="action-bar">
+    <a href="index.html" class="btn btn-back">
+      <i class="fas fa-arrow-left"></i> Back to Portfolio
+    </a>
+    <button onclick="window.print()" class="btn btn-print">
+      <i class="fas fa-print"></i> Print / Save as PDF
+    </button>
+  </div>
+
+  <!-- Printable Resume Sheet Container -->
+  <div class="resume-container">
+    <header class="resume-header">
+      <!-- ✏️ EDIT: Name & Contact -->
+      <h1>ANUJ BHARTI</h1>
+      <div class="contact-line">
+        <strong>(+91) 7889672607</strong> &nbsp;|&nbsp; <strong>anujb1877@gmail.com</strong>
+      </div>
+      <div class="links-line">
+        <a href="https://github.com/Anuj0bharti" target="_blank"><i class="fab fa-github"></i> @Anuj0bharti</a>
+        <span>•</span>
+        <a href="https://linkedin.com/in/anuj-bharti-9626a227b" target="_blank"><i class="fab fa-linkedin"></i> anuj-bharti-9626a227b</a>
+      </div>
+    </header>
+
+    <!-- Career Objective -->
+    <section>
+      <h2 class="section-title"><i class="fas fa-bullseye"></i> Career Objective</h2>
+      <p>
+        I am currently pursuing my B.E. in Computer Science (4th year) at Hirasugar Institute of Technology, Nidasoshi. As a fresher, I seek an opportunity to work in an organization where I can utilize my knowledge and contribute positively toward achieving organizational goals.
+      </p>
+    </section>
+
+    <!-- Education -->
+    <section>
+      <h2 class="section-title"><i class="fas fa-graduation-cap"></i> Educational Qualifications</h2>
+      <div style="margin-bottom: 0.75rem;">
+        <div class="edu-item">
+          <span class="edu-degree">B.E. Computer Science and Engineering &mdash; HSIT, Nidasoshi (2027)</span>
+          <span class="edu-score">CGPA: 7.8 (till 6th sem)</span>
+        </div>
+        <div class="edu-item">
+          <span class="edu-degree">PUC &mdash; Rigeda Convent Hr. Sec. School (2023)</span>
+          <span class="edu-score">76%</span>
+        </div>
+        <div class="edu-item">
+          <span class="edu-degree">SSLC &mdash; Rigeda Convent Hr. Sec. School (2021)</span>
+          <span class="edu-score">71.5%</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Projects -->
+    <section>
+      <h2 class="section-title"><i class="fas fa-laptop-code"></i> Key Projects</h2>
+      <div class="project-item">
+        <div class="project-title">
+          Animal detection and recognition using AI <span class="project-tech">(Python, AI, DBMS, CNN, OpenCV)</span>
+        </div>
+        <ul>
+          <li>Can be used for surveillance in farms, zoos, and restricted areas.</li>
+          <li>Image, live and video input support for automated recognition and detection.</li>
+          <li>User-friendly interface for detection results and event logging.</li>
+        </ul>
+      </div>
+
+      <div class="project-item">
+        <div class="project-title">
+          AI-Enabled Early Warning & Reporting System for Child Safety <span class="project-tech">(AI, IoT, GPS, Python, Mobile/Web)</span>
+        </div>
+        <ul>
+          <li>Real-time continuous child monitoring, location tracking, and geofencing.</li>
+          <li>Smart safety software for smartwatch with instant emergency alert system.</li>
+          <li>Technologies: AI, IoT, GPS, Python, Mobile/Web Application.</li>
+        </ul>
+      </div>
+
+      <div class="project-item">
+        <div class="project-title">
+          Mini Projects & Utilities <span class="project-tech">(Python, Java, Web Development, Flask, Pygame, C)</span>
+        </div>
+        <ul>
+          <li>Engineered algorithmic solutions, data structure implementations, and responsive user interfaces.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section>
+      <h2 class="section-title"><i class="fas fa-award"></i> Certifications and Achievements</h2>
+      <ol>
+        <li>UNIX & Linux OS Fundamentals Training offered by Infosys Springboard</li>
+        <li><strong>2nd Prize – Technical Paper Presentation</strong>, HSIT Quest 2026</li>
+        <li>Modern Web Development offered by Infosys Springboard</li>
+        <li>AWS Academy Graduate - Generative AI Foundations - Training Badge</li>
+        <li>Hackathon Finalist – Hirasugar Institute of Technology</li>
+        <li>Artificial Intelligence Fundamentals – IBM SkillsBuild</li>
+      </ol>
+    </section>
+
+    <!-- Skills -->
+    <section>
+      <h2 class="section-title"><i class="fas fa-cogs"></i> Technical Skills</h2>
+      <ul style="list-style: square;">
+        <li><strong>Python Ecosystem:</strong> NumPy, Pandas, OpenCV, Matplotlib, Flask, Pygame</li>
+        <li><strong>Web Development:</strong> HTML, CSS, JavaScript, Bootstrap, Responsive Design</li>
+        <li><strong>Systems & Core:</strong> C (Data Structures, Pointers, File Handling), Java, Linux/UNIX OS</li>
+        <li><strong>Databases & Tools:</strong> DBMS, SQL, Git & GitHub, IoT & GPS Sensors</li>
+      </ul>
+    </section>
+
+    <!-- Languages -->
+    <section>
+      <h2 class="section-title"><i class="fas fa-globe"></i> Languages Known</h2>
+      <p>English, Hindi</p>
+    </section>
+  </div>
+
+</body>
+</html>
