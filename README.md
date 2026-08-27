@@ -121,6 +121,9 @@ Open `style.css` and customize your primary neon accent colors right at the top:
 3. Go to **Repo Settings** -> **Pages** -> Set Source to **`main` branch / `root`** -> Click **Save**.
 4. Your website is live at `https://<your-username>.github.io/<repo-name>/` in 60 seconds!
 
+
+preview available at  https://anuj0bharti.github.io/cyber-theme-portfolio-/
+
 ---
 
 ### Option B: Vercel / Netlify
